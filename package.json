@@ -1,0 +1,13 @@
+{
+  "name": "express-simple-starter",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "stripe": "^22.3.1"
+  }
+}
